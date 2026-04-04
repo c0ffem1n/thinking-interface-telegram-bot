@@ -13,9 +13,6 @@
 <a id="english"></a>
 ## English
 
-### Project folder
-
-The codebase is easier to recognize in a folder named **`thinking-interface-telegram-bot`** (instead of a generic `tg_taskbot`). Rename the directory when nothing is locking it (close the IDE window opened on this project, then rename in File Explorer or run `Rename-Item` in PowerShell from the parent `Documents` folder).
 
 ### What this project is
 
